@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Masked Autoencoders: A PyTorch Implementation
 
 <p align="center">
@@ -154,3 +155,7 @@ The pre-training instruction is in [PRETRAIN.md](PRETRAIN.md).
 ### License
 
 This project is under the CC-BY-NC 4.0 license. See [LICENSE](LICENSE) for details.
+=======
+# Anomaly-Detection-of-X-ray-images
+This repository includes the program that we are developing as the final year project of our bachelor's degree.
+>>>>>>> 8ef5cf1967f1227d28e737e1dba6369c27d6aacd
